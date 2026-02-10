@@ -1,0 +1,59 @@
+model,mean_rwis,mean_wis
+ensemble_median(moirai_moe+tabpfn-ts),0.27374764477879454,0.18996315365427904
+ensemble_inv_conf(moirai_moe+tabpfn-ts),0.2747288995292459,0.19097106608195175
+ensemble_median(tabpfn-ts+timesfm),0.2955114369437851,0.20908614123614977
+tabpfn-ts,0.29705309045977946,0.20681929620064748
+ensemble_inv_conf(tabpfn-ts+timesfm),0.3046823223286959,0.2137538278006741
+ensemble_median(moirai2+tabpfn-ts),0.30559729983103523,0.2132867026520606
+ensemble_inv_conf(moirai2+moirai_moe+tabpfn-ts),0.3098698712265564,0.21833444220612003
+ensemble_inv_conf(moirai_moe+tabpfn-ts+timesfm),0.3128693382484426,0.22149650798265164
+ensemble_inv_conf(moirai2+tabpfn-ts),0.31565797596364975,0.22009921648051
+ensemble_inv_conf(chronos (chronos-2)+moirai_moe+tabpfn-ts),0.3270528954356688,0.23297906365793716
+ensemble_inv_conf(moirai2+moirai_moe+tabpfn-ts+timesfm),0.3284746668698158,0.23312055840880241
+ensemble_inv_conf(chronos (chronos-2)+tabpfn-ts),0.32860798012454095,0.23283978170192565
+ensemble_median(chronos (chronos-2)+tabpfn-ts),0.32892617752234454,0.23366807339185064
+ensemble_inv_conf(moirai2+tabpfn-ts+timesfm),0.33112332091819596,0.2339985442252344
+ensemble_inv_conf(chronos (chronos-2)+moirai2+moirai_moe+tabpfn-ts),0.3390106285615745,0.24195436995894792
+ensemble_median(moirai2+moirai_moe+tabpfn-ts),0.33992382079902406,0.23906971630387536
+ensemble_inv_conf(chronos (chronos-2)+moirai_moe+tabpfn-ts+timesfm),0.34465089927530157,0.24683208046599847
+ensemble_inv_conf(chronos (chronos-2)+moirai2+tabpfn-ts),0.3459417494106059,0.24612737358050035
+ensemble_inv_conf(chronos (chronos-2)+tabpfn-ts+timesfm),0.3477986356115092,0.24886123841925395
+ensemble_inv_conf(chronos (chronos-2)+moirai2+moirai_moe+tabpfn-ts+timesfm),0.34946788900175,0.2500128117945806
+ensemble_median(moirai_moe+tabpfn-ts+timesfm),0.34958433639299347,0.2522262763365173
+ensemble_median(moirai2+moirai_moe+tabpfn-ts+timesfm),0.3526707066083667,0.25152741102750525
+ensemble_inv_conf(chronos (chronos-2)+moirai2+tabpfn-ts+timesfm),0.3546922417045697,0.25348653470724847
+moirai_moe,0.3568706152621125,0.2551833395011063
+ensemble_median(moirai2+moirai_moe),0.3581381417551732,0.25501825335001227
+ensemble_inv_conf(moirai2+moirai_moe),0.35932321639346376,0.2563050349015772
+ensemble_median(chronos (chronos-2)+moirai2+moirai_moe+tabpfn-ts),0.36120752843900367,0.2571009568759175
+ensemble_median(chronos (chronos-2)+moirai2+tabpfn-ts),0.36574537139878627,0.25924964735898237
+ensemble_median(moirai2+tabpfn-ts+timesfm),0.3690430153980879,0.2604140935767198
+ensemble_median(chronos (chronos-2)+moirai_moe+tabpfn-ts),0.3694046593795764,0.26334397909203966
+ensemble_inv_conf(moirai2+moirai_moe+timesfm),0.3740720703141539,0.26781914362952913
+ensemble_median(chronos (chronos-2)+moirai_moe+tabpfn-ts+timesfm),0.3751936057710366,0.27143765139917003
+ensemble_median(chronos (chronos-2)+moirai2+moirai_moe+tabpfn-ts+timesfm),0.3777662238786079,0.27295956057502296
+ensemble_median(chronos (chronos-2)+moirai2+tabpfn-ts+timesfm),0.38066045384853425,0.27368153039012827
+ensemble_median(moirai_moe+timesfm),0.38337082384407234,0.2763601222321439
+ensemble_median(moirai2+moirai_moe+timesfm),0.3847332249560466,0.27677080597923664
+ensemble_inv_conf(chronos (chronos-2)+moirai2+moirai_moe),0.38523891748772365,0.27697837526515867
+ensemble_inv_conf(moirai_moe+timesfm),0.38725974913349803,0.27888938474473796
+ensemble_inv_conf(chronos (chronos-2)+moirai2+moirai_moe+timesfm),0.39031232462030685,0.28087180955558133
+ensemble_median(chronos (chronos-2)+tabpfn-ts+timesfm),0.3942470699726684,0.28824146272522694
+ensemble_inv_conf(moirai2+timesfm),0.39499068428070955,0.28215484474144775
+moirai2,0.39523411748580356,0.278570656716314
+ensemble_median(chronos (chronos-2)+moirai2+moirai_moe),0.39586305998378707,0.2844908833113205
+ensemble_median(chronos (chronos-2)+moirai2+moirai_moe+timesfm),0.39668162849925037,0.2866080448689906
+ensemble_median(chronos (chronos-2)+moirai_moe+timesfm),0.3968321959475029,0.28817170410337956
+ensemble_median(moirai2+timesfm),0.39698020228998315,0.28425461863874324
+ensemble_inv_conf(chronos (chronos-2)+moirai_moe),0.40024895171875374,0.2885752415932455
+ensemble_median(chronos (chronos-2)+moirai_moe),0.402472650403879,0.2897315122120395
+ensemble_inv_conf(chronos (chronos-2)+moirai_moe+timesfm),0.4045686298963167,0.2923040341010634
+ensemble_inv_conf(chronos (chronos-2)+moirai2+timesfm),0.4072817531322153,0.2932301597250259
+ensemble_inv_conf(chronos (chronos-2)+moirai2),0.4103552247433638,0.2945638765045866
+ensemble_median(chronos (chronos-2)+moirai2),0.4155253391602133,0.2988886660347673
+ensemble_median(chronos (chronos-2)+moirai2+timesfm),0.41933349753926086,0.30396911405539506
+ensemble_median(chronos (chronos-2)+timesfm),0.4368148414571412,0.31701766609562354
+ensemble_inv_conf(chronos (chronos-2)+timesfm),0.4371801178964315,0.3171773412021528
+timesfm,0.44523448111318303,0.3218675674478821
+chronos (chronos-2),0.45694359517679767,0.3299818152943803
+mitra,,
